@@ -174,3 +174,126 @@ footer {
     transform: scale(1.05);
     box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
 }
+
+/* ==========================================
+   BLOG STYLES
+   ========================================== */
+
+.blog-post {
+    background: white;
+    border-radius: 12px;
+    padding: 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-post:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.blog-header {
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.blog-title {
+    color: #2d3748;
+    font-size: 2em;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.blog-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 0.95em;
+    color: #718096;
+}
+
+.blog-date,
+.blog-author,
+.blog-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.blog-content {
+    color: #4a5568;
+    font-size: 1.05em;
+    line-height: 1.8;
+}
+
+.blog-content p {
+    margin-bottom: 20px;
+}
+
+.blog-content h3 {
+    color: #2d3748;
+    font-size: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #667eea;
+}
+
+.blog-content ul,
+.blog-content ol {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.blog-content li {
+    margin-bottom: 10px;
+}
+
+.blog-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.tag {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 500;
+    transition: transform 0.2s;
+}
+
+.tag:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+    
+    .blog-post {
+        padding: 25px;
+    }
+    
+    .blog-title {
+        font-size: 1.5em;
+    }
+    
+    .blog-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
